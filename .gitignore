@@ -1,0 +1,19 @@
+
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Dataset
+data/
+
+# Model artifacts
+artifacts/
+*.pkl
+*.joblib
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment variables
+.env
